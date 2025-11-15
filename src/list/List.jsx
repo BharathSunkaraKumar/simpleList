@@ -163,7 +163,7 @@ const List = () => {
                                 <div className='flex justify-between items-center'>
                                     <i className={each.completed ? "line-through text-gray-500" : "font-semibold text-xl hover:font-extrabold"}>{each.item}</i>
                                     <div className='flex items-center gap-2'>
-                                        <button onClick={()=>handleDeleteThing(each.id)} className='px-2 py-2 text-white text-red-500'><CiCircleRemove size={26}/>
+                                        <button onClick={()=>handleDeleteThing(each.id)} className='px-2 py-2 text-red-500'><CiCircleRemove size={26}/>
 </button>                           <button>
                                         <TiTick onClick={()=>{handlecompleteThing(each.id)}} className='hover:cursor-pointer hover:text-blue-500' size={32}/>
                                     </button>
