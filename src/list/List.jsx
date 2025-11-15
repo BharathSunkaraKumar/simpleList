@@ -116,7 +116,7 @@ const List = () => {
                     <IoToday />
                 </button>
                 <button onClick={hanldeThing} className='bg-green-600 px-4 py-2 text-white rounded-xl hover:bg-green-700 transition-colors flex items-center gap-3 mb-3'>
-                    <span>Things to Remmber</span>
+                    <span>Things to Remember</span>
                     <RiTimerFill />
                     </button>
             </div>
